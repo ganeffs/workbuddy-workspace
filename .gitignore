@@ -1,0 +1,38 @@
+# Build outputs
+dist/
+build/
+out/
+
+# Dependencies
+node_modules/
+vendor/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# CC-Switch installer files (not part of project source)
+CC-Switch-Portable.zip
+cc-switch-setup.exe
+CC-Switch-v3.16.3-Windows.msi
+CC-Switch-Windows.msi
+CC-Switch/
+
+# WorkBuddy workspace data
+.workbuddy/
